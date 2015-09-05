@@ -27,12 +27,14 @@ You **don't** need to have done the [original Angular tutorial](https://docs.ang
 
 ### Getting set up
 
-To run the code on your local machine, you'll need those installed:
+To browse and run the code on your local machine, you'll need those installed:
 
 * [Git](https://git-scm.com/downloads), the version control system.
 * [Leiningen](http://leiningen.org/#install), the popular Clojure project management tool
 
 #### Downloading the code
+
+To download the full code for the tutorial, run these commands in a terminal window:
 
 ```bash
 git clone git@github.com:vvvvalvalval/reagent-phonecat-tutorial.git
