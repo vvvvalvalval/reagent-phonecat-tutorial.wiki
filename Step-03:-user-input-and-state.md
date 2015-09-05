@@ -110,3 +110,13 @@ All that's left to do is to add our `search-cpnt` to our `top-cpnt`
       [:div.col-md-8 [<phones-list> phones search]]
       ]]))
 ```
+
+## Summary
+
+We've learned several things in this step : 
+
+* To manage state, Reagent provides its own flavor of Clojure's `atom`, called _ratom_. The 'magic of Reagent' is that components that deref _ratoms_ automatically re-render when the value stored in the ratom changes.
+* You attach event handlers to DOM elements by adding `:on-click`, `:on-change` properties to the attributes maps.
+* As we saw in the `<phones-list>` component, having the whole expressive power of ClojureScript in rendering functions lets you declare sophisticated UIs very effectively.
+
+In the **[next step](https://github.com/vvvvalvalval/reagent-phonecat-tutorial/wiki/Step-04:-Reagent-cursors)**, we'll go even further by learning about _Reagent Cursors_, a generalisation of ratoms which provide a restricted view into a ratom.
