@@ -77,3 +77,9 @@ All that's left to do is to reflect these changes in `top-cpnt`:
       [:div.col-md-8 [<phones-list> phones search @order-prop-state]]
       ]]))
 ``` 
+
+## Summary
+
+Reagent cursors can help decouple components from your application state, by making them operate on a restricted scope of the underlying ratom.
+
+In the **[next step](https://github.com/vvvvalvalval/reagent-phonecat-tutorial/wiki/Step-05:-talking-to-the-server)**, we'll see how to use AJAX in our app.
