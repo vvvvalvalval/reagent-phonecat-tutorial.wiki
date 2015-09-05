@@ -63,3 +63,21 @@ To start a process which serves your app locally with a REPL and hot-code reload
 From time to time, code changes will be too significant for hot-code reloading to follow. In this case, just refresh your browser tab.
 
 When adding new library dependencies, you'll need to restart the build process. When that happens, just kill your build process by typing Ctrl-C, then run the `lein do clean, deps, figwheel` command.
+
+#### Using the REPL
+
+After your REPL fires up, you'll want to move inside the `reagent-phonecat.core` namespace : 
+
+```
+cljs.user => (in-ns 'reagent-phonecat.core)
+```
+Now you can type in any ClojureScript code as if you were writing it in your editor. Since your terminal is probably not a great editing environment, you'll probably want to first type your code in your editor, then paste it in the terminal. To ensure you don't break anything in your file when doing this, you may want to wrap this 'REPL-code' in a `comment` form : 
+
+```clojure
+(comment ;; you can safely put any code in here, it will not be evaluated
+  (println "hello world")
+  (doc reduce)
+  (swap state update :phones #(drop 3 %))
+)
+```
+
