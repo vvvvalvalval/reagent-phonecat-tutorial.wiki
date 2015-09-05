@@ -1,6 +1,6 @@
 **[Diff](https://github.com/vvvvalvalval/reagent-phonecat-tutorial/compare/step-3...step-4)**
 
-_To reset your workspace for this step, run_ `git checkout step-1`.
+_To reset your workspace for this step, run_ `git checkout step-4`, then refresh your page.
 
 ***
 
