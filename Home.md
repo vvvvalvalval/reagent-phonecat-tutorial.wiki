@@ -23,7 +23,9 @@ You **don't** need to have done the [original Angular tutorial](https://docs.ang
 
 ## Following along
 
+This section explains how to set up an interactive development environment so that you can play with the code.
 
+If you only want to read the tutorial, you can skip this section and head straight to [Step 0](https://github.com/vvvvalvalval/reagent-phonecat-tutorial/wiki/Step-00:-basic-app-setup).
 
 ### Getting set up
 
