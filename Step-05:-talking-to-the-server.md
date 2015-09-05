@@ -1,3 +1,9 @@
+**[Diff](https://github.com/vvvvalvalval/reagent-phonecat-tutorial/compare/step-4...step-5)**
+
+_To reset your workspace for this step, run_ `git checkout step-1`.
+
+***
+
 So far we've been cheating by using a hardcoded list of phones, now let's make our application more realistic by loading the list of phones via HTTP.
 
 Our HTTP server serves the list of phones in JSON format at the path `/phones/phones.json`. What we need to do is:
