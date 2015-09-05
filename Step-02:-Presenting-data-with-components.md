@@ -19,7 +19,7 @@ First, we add a list of phones to our namespace; for the sake of brevity, it's h
 
 ### Defining our view with components
 
-Now, we define *components* to present this data in our view. In Reagent, a component is usually defined as a simple ClojureScript function, which takes some data as arguments and returns a data structure similar to what we saw in the previous step.
+Now, we define *components* to present this data in our view. In Reagent, a component is usually defined as a simple ClojureScript function, which takes some data as arguments and returns a data structure representing the DOM, just like what we saw in the previous step.
 
 ```clojure
 (declare ;; here we declare our components to define their in an order that feels natural.  
