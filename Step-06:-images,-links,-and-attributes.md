@@ -1,3 +1,9 @@
+**[Diff](https://github.com/vvvvalvalval/reagent-phonecat-tutorial/compare/step-5...step-6)**
+
+_To reset your workspace for this step, run_ `git checkout step-6`.
+
+***
+
 We'll make our highly-functional app more friendly by adding images, links and CSS styling.
 
 Most of the changes are on the `phone-item` component:
