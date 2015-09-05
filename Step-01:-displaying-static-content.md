@@ -37,3 +37,12 @@ If you've ever used Hiccup for server-side HTML templating, this is very similar
 * For `id` and `class` attributes, there is also a shortcut notation in the keyword element.
 
 This is all nice, but if we're only going to display some static content, there's no point making a Single Page Application - we could just have rendered the HTML on the server side. SPAs are only relevant when the client *knows* about your information model, and generate views from the data - which we'll see in the next step.
+
+## Summary
+
+We've learned the basics of 'DOM templating' in Reagent:
+
+* DOM Nodes are represented Clojure data structures : vectors for elements, keywords for tag names, maps for attributes list
+* `reagent.core/render` mounts the declared view into the DOM.
+
+We now know how to write our UI, in the **[next step](https://github.com/vvvvalvalval/reagent-phonecat-tutorial/wiki/Step-02:-Presenting-data-with-components)** we'll learn how to factor it into components.
