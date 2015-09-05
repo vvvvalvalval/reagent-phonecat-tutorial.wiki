@@ -1,3 +1,9 @@
+**[Diff](https://github.com/vvvvalvalval/reagent-phonecat-tutorial/compare/step-1...step-2)**
+
+_To reset your workspace for this step, run_ `git checkout step-2`.
+
+***
+
 Now that we know how to create views in Reagent, we'll generate these views dynamically from *data*.
 
 ### Adding our model data
