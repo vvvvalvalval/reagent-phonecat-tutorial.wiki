@@ -77,3 +77,7 @@ I put it here so that you could experiment interacting with our namespace from t
 ```
 
 You should see the message displayed in you browser console, which means you can interact with your application while it's running.
+
+***
+
+Now that we're set up, let's move to [step 1](https://github.com/vvvvalvalval/reagent-phonecat-tutorial/wiki/Step-01:-displaying-static-content).
