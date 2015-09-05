@@ -1,3 +1,9 @@
+**[Diff](https://github.com/vvvvalvalval/reagent-phonecat-tutorial/compare/step-8...step-10)**
+
+_To reset your workspace for this step, run_ `git checkout step-10`.
+
+***
+
 Sometimes, it really only makes sense to have some state be local to a component, not global. We'll see how to make Reagent components which have local state, by adding a feature to the phone detail page: the ability to change the main picture.
 
 ### Stateful components in React and Reagents
