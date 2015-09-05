@@ -1,4 +1,4 @@
-**[Browse code](https://github.com/vvvvalvalval/reagent-phonecat-tutorial/blob/step-1/src/cljs/reagent_phonecat_tutorial/core.cljs#L1) - [Diff](https://github.com/vvvvalvalval/reagent-phonecat-tutorial/compare/step-0...step-1#diff-0bf18c482292a447479e4cfbf8a64631)**
+**[Browse code](https://github.com/vvvvalvalval/reagent-phonecat-tutorial/blob/step-1/src/cljs/reagent_phonecat_tutorial/core.cljs#L1) - [Diff](https://github.com/vvvvalvalval/reagent-phonecat-tutorial/compare/step-0...step-1#diff-0bf18c482292a447479e4cfbf8a64631) - [Live demo](http://reagent-phonecat-tutorial.s3-website-us-east-1.amazonaws.com/step-01/)**
 
 _To reset your workspace for this step, run_ `git checkout step-1`, then refresh your page.
 
