@@ -27,14 +27,14 @@ This section explains how to set up an interactive development environment so th
 
 If you only want to read the tutorial, you can skip this section and head straight to [Step 0](https://github.com/vvvvalvalval/reagent-phonecat-tutorial/wiki/Step-00:-basic-app-setup).
 
-### Getting set up
+#### Getting set up
 
 To browse and run the code on your local machine, you'll need those installed:
 
 * [Git](https://git-scm.com/downloads), the version control system.
 * [Leiningen](http://leiningen.org/#install), the popular Clojure project management tool
 
-### Downloading the code
+#### Downloading the code
 
 To download the full code for the tutorial, run these commands in a terminal window:
 
@@ -43,8 +43,20 @@ git clone git@github.com:vvvvalvalval/reagent-phonecat-tutorial.git
 cd reagent-phonecat-tutorial/
 ```
 
+In order to get the library dependencies, run the `lein deps` command in the directory.
+
 The code for each of the 12 steps of this tutorial lives in a branch called `step-<n>` (from `step-0` to `step-12` - `step-9` is skipped), so all you have to do to edit the code for a particular step is :
 
 ```
 git checkout step-<n>
 ```
+
+#### Interactive development
+
+This repository uses [Figwheel](https://github.com/bhauman/lein-figwheel) to provide you a highly interactive development experience, giving you : 
+
+* a ClojureScript REPL ([_Read Eval Print Loop_](https://en.wikipedia.org/wiki/Read%E2%80%93eval%E2%80%93print_loop)), which lets you manipulate the app state by hand, experiment with functions, and print documentation.
+* _Hot-code reloading_, wihch essentially sends code changes to the browser without erasing the state of your running app.
+
+To start a process which serves your app locally with a REPL and hot-code reloading, run the `lein figwheel` command in the tutorial directory.
+
