@@ -1,4 +1,4 @@
-**[Diff](https://github.com/vvvvalvalval/reagent-phonecat-tutorial/compare/step-10...step-11)**
+**[Diff](https://github.com/vvvvalvalval/reagent-phonecat-tutorial/compare/step-10...step-11#diff-0fff143854a4f5c0469a3819b978a483)**
 
 _To reset your workspace for this step, run_ `git checkout step-11`.
 
