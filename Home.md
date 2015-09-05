@@ -6,7 +6,7 @@ This tutorial was modeled after the official (and quite good) [Phonecat Tutorial
 
 We'll be progressively building an online catalog of phones. You can see the final version [here](http://reagent-phonecat-tutorial.s3-website-us-east-1.amazonaws.com/step-12/#/phones).
 
-The kind of website we're making is a [_Single Page Application_](https://en.wikipedia.org/wiki/Single-page_application) (SPA). Unlike a classical website, in which the client loads HTML pages as the user navigates through the app, in an SPA only one HTML page is actually loaded, after which a script dynamically loads data from the server and modifies the DOM, giving the experience of having several logical pages.
+The kind of website we're making is a [_Single Page Application_](https://en.wikipedia.org/wiki/Single-page_application) (SPA). Unlike a classical website, in which the client loads HTML pages as the user navigates through the app, in an SPA only one HTML page is actually loaded, after which a script dynamically exchanges data with the server and modifies the DOM, giving the experience of having several logical pages.
 
 SPAs allow for a very fluid an interactive user experience, but they do bring in some technical challenges, notably because they require sophisticated _state_ management; this is where ClojureScript and React's semantics are leveraged.
 
