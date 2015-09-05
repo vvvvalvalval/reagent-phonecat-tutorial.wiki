@@ -34,11 +34,17 @@ To browse and run the code on your local machine, you'll need those installed:
 * [Git](https://git-scm.com/downloads), the version control system.
 * [Leiningen](http://leiningen.org/#install), the popular Clojure project management tool
 
-#### Downloading the code
+### Downloading the code
 
 To download the full code for the tutorial, run these commands in a terminal window:
 
 ```bash
 git clone git@github.com:vvvvalvalval/reagent-phonecat-tutorial.git
 cd reagent-phonecat-tutorial/
+```
+
+The code for each of the 12 steps of this tutorial lives in a branch called `step-<n>` (from `step-0` to `step-12` - `step-9` is skipped), so all you have to do to edit the code for a particular step is :
+
+```
+git checkout step-<n>
 ```
