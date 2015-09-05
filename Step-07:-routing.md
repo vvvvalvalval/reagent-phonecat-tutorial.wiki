@@ -2,6 +2,11 @@
 
 _To reset your workspace for this step, run_ `git checkout step-7`.
 
+You will probably need to restart you Figwheel process and install the dependencies. Type ^C in your terminal to stop your Figwheel build process, then run :
+
+```clojure
+lein do deps, clean, figwheel
+```
 ***
 
 Although we are technically writing a Single Page App, we want to give our users the experience of having several pages across which they can navigate. What's more, we have the requirement that the page the users is currently seeing is reflected the URL, to leverage the browsers navigational features (i.e the view stays the same when you reload the tab, you can use the history, etc.). This is a classic requirement of SPAs, which is called ***routing***.
