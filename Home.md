@@ -20,3 +20,17 @@ This tutorial assumes:
 * prior knowledge of React may help, but is not mandatory (I'm the author and I made app with Reagent before even trying React)
 
 You **don't** need to have done the [original Angular tutorial](https://docs.angularjs.org/tutorial/step_00) to go through this one.
+
+## Following along
+
+
+
+### Getting set up
+
+To run the code on your local machine, you'll need those installed:
+
+* [Git](https://git-scm.com/downloads), the version control system.
+* [Leiningen](http://leiningen.org/#install), the popular Clojure project management tool
+
+#### Downloading the code
+
