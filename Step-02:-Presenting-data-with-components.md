@@ -78,3 +78,12 @@ This is a general problem you encounter with lists of components in React: basic
      ^{:key (:name phone)} [<phone-item> phone]
      )])
 ```
+
+## Summary
+
+* Very intuitively, a component in Reagent is a function that accepts data and returns a data structure representing the DOM; we call this a _rendering function_.
+* In this data structure, other components may be called
+* Under the hood, Reagent will translate these data structures into React's virtual DOM
+* When you have a sequence of components inside a rendering function, don't forget to add `:key` metadata.
+
+In the **[next step](https://github.com/vvvvalvalval/reagent-phonecat-tutorial/wiki/Step-03:-user-input-and-state)**, we'll learn to handle user in put and state.
