@@ -2,6 +2,12 @@
 
 _To reset your workspace for this step, run_ `git checkout step-5`.
 
+You will probably need to restart you Figwheel process and install the dependencies. Type ^C in your terminal to stop your Figwheel build process, then run :
+
+```clojure
+lein do deps, clean, figwheel
+```
+
 ***
 
 So far we've been cheating by using a hardcoded list of phones, now let's make our application more realistic by loading the list of phones via HTTP.
