@@ -34,3 +34,7 @@ To run the code on your local machine, you'll need those installed:
 
 #### Downloading the code
 
+```bash
+git clone git@github.com:vvvvalvalval/reagent-phonecat-tutorial.git
+cd reagent-phonecat-tutorial/
+```
