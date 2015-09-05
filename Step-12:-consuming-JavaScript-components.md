@@ -1,3 +1,9 @@
+**[Diff](https://github.com/vvvvalvalval/reagent-phonecat-tutorial/compare/step-11...step-12)**
+
+_To reset your workspace for this step, run_ `git checkout step-12`.
+
+***
+
 In this step, we'll add some animations over our components. It will be the occasion to call native JavaScript libraries from ClojureScript:
 
 1. We'll use React's CSSTransitionGroup to apply animations.
