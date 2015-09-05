@@ -1,3 +1,9 @@
+**[Diff](https://github.com/vvvvalvalval/reagent-phonecat-tutorial/compare/step-10...step-11)**
+
+_To reset your workspace for this step, run_ `git checkout step-11`.
+
+***
+
 Our application works as is, but it's not very robust:
 * It does not handle errors e.g when fetching data from the serve
 * Because we didn't have any proper way of managing asynchrony, we complected data-fetching and state management in the `load-page-data!` function, which is not pure for that matter. That's not very Clojuresque.
