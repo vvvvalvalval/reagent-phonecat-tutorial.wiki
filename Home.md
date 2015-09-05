@@ -56,7 +56,10 @@ git checkout step-<n>
 This repository uses [Figwheel](https://github.com/bhauman/lein-figwheel) to provide you a highly interactive development experience, giving you : 
 
 * a ClojureScript REPL ([_Read Eval Print Loop_](https://en.wikipedia.org/wiki/Read%E2%80%93eval%E2%80%93print_loop)), which lets you manipulate the app state by hand, experiment with functions, and print documentation.
-* _Hot-code reloading_, wihch essentially sends code changes to the browser without erasing the state of your running app.
+* _Hot-code reloading_, which essentially sends code changes to the browser without erasing the state of your running app.
 
-To start a process which serves your app locally with a REPL and hot-code reloading, run the `lein figwheel` command in the tutorial directory.
+To start a process which serves your app locally with a REPL and hot-code reloading, run the `lein figwheel` command in a terminal in the tutorial directory.
 
+From time to time, code changes will be too significant for hot-code reloading to follow. In this case, just refresh your browser tab.
+
+When adding new library dependencies, you'll need to restart the build process. When that happens, just kill your build process by typing Ctrl-C, then run the `lein do clean, deps, figwheel` command.
