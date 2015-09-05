@@ -1,5 +1,3 @@
-# Step 0: basic app setup
-
 ## Launching the development environment
 
 We'll begin this first step by barely using Reagent at all.
