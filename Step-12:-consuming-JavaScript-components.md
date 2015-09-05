@@ -2,6 +2,12 @@
 
 _To reset your workspace for this step, run_ `git checkout step-12`.
 
+You will probably need to restart you Figwheel process and install the dependencies. Type ^C in your terminal to stop your Figwheel build process, then run :
+
+```clojure
+lein do deps, clean, figwheel
+```
+
 ***
 
 In this step, we'll add some animations over our components. It will be the occasion to call native JavaScript libraries from ClojureScript:
