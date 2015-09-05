@@ -1,3 +1,9 @@
+**[Diff](https://github.com/vvvvalvalval/reagent-phonecat-tutorial/compare/step-3...step-4)**
+
+_To reset your workspace for this step, run_ `git checkout step-1`.
+
+***
+
 Let's keep improving our phones list by enabling our users to order the phones by some property. This is similar to what we did in the previous step, but we're going to do it differently, using another feature of Reagent: cursors.
 
 First, we'll add an `:order-prop` property to our state atom:
