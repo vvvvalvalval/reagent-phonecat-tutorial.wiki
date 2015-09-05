@@ -2,6 +2,7 @@
 
 _To reset your workspace for this step, run_ `git checkout step-1`.
 
+
 In order to get familiar with Reagent syntax for representing views, let's add some static content to our page. 
 The `reagent-phonecat.core` namespaces now looks like:
 
