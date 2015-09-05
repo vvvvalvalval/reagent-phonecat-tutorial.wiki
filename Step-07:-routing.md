@@ -1,3 +1,9 @@
+**[Diff](https://github.com/vvvvalvalval/reagent-phonecat-tutorial/compare/step-6...step-7)**
+
+_To reset your workspace for this step, run_ `git checkout step-7`.
+
+***
+
 Although we are technically writing a Single Page App, we want to give our users the experience of having several pages across which they can navigate. What's more, we have the requirement that the page the users is currently seeing is reflected the URL, to leverage the browsers navigational features (i.e the view stays the same when you reload the tab, you can use the history, etc.). This is a classic requirement of SPAs, which is called ***routing***.
 
 ## How does routing work ?
