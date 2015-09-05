@@ -81,3 +81,6 @@ Now you can type in any ClojureScript code as if you were writing it in your edi
 )
 ```
 
+## Let's get started!
+
+Ready to go? It's [this way](https://github.com/vvvvalvalval/reagent-phonecat-tutorial/wiki/Step-00:-basic-app-setup).
