@@ -3,7 +3,7 @@
 We'll begin this first step by barely using Reagent at all.
 
 Run this command:
-    git checkout -f step-0
+    git checkout step-0
 
 Now to start a local server, run:
 
@@ -15,7 +15,7 @@ This uses the Figwheel Leiningen plugin to start a build process that:
  * watch your source files for changes, 
  * and start a ClojureScript REPL.
 
-If everything went well, you can now navigate to [http://localhost:3447](http://localhost:3449) to see the running application. You should see a white page with a minimalistic "Nothing here yet!" message on it.
+If everything went well, you can now navigate to [http://localhost:3449/index.html](http://localhost:3449/index.html) to see the running application. You should see a white page with a minimalistic "Nothing here yet!" message on it.
 
 Now go back to your terminal, where you should now see a ClojureScript REPL prompt:
 
