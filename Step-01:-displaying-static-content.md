@@ -1,3 +1,7 @@
+[Diff](https://github.com/vvvvalvalval/reagent-phonecat-tutorial/compare/step-0...step-1)
+
+To reset your workspace for this step, run `git checkout step-1`.
+
 In order to get familiar with Reagent syntax for representing views, let's add some static content to our page. 
 The `reagent-phonecat.core` namespaces now looks like:
 
