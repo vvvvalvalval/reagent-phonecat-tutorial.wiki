@@ -1,4 +1,4 @@
-**[Browse the code](https://github.com/vvvvalvalval/reagent-phonecat-tutorial/blob/step-0/src/cljs/reagent_phonecat_tutorial/core.cljs#L1)**
+**[Browse code](https://github.com/vvvvalvalval/reagent-phonecat-tutorial/blob/step-0/src/cljs/reagent_phonecat_tutorial/core.cljs#L1)**
 
 ***
 
