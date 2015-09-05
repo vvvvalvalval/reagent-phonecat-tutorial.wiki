@@ -1,3 +1,9 @@
+**[Diff](https://github.com/vvvvalvalval/reagent-phonecat-tutorial/compare/step-7...step-8)**
+
+_To reset your workspace for this step, run_ `git checkout step-8`.
+
+***
+
 In this step, we'll make the detailed phone page. This will be an occasion to practice templating and data-loading a little more.
 
 (*Note*: I've merged in the Step 9 of the original tutorial, which introduced a dedicated AngularJS feature (filters) which functionality is trivial to obtain in Reagent since you have all the expressivity of ClojureScript to describe your views.)
