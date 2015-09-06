@@ -244,3 +244,9 @@ Now all that's left to do is to catch and handle the Error in the routing logic 
             )))))
 
 ```
+
+## Summary
+
+* `core.async` helps us write our asynchronous control flow in a seemingly synchronous manner; this can be very useful to make state transitions more manageable.
+* in particular, we can write all of our error logic using JavaScript Errors
+* we have seen how this can make our data-fetching and routing logic more robust
