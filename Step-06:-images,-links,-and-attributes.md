@@ -21,3 +21,7 @@ Most of the changes are on the `phone-item` component:
 - As we've already seen, Reagent lets us declare HTML attributes as plain Clojure maps
 - There is also a shorthand notation for CSS classes, e.g `[:div.my-class]`
 - The link of the phone points to a page that does not exist yet.
+
+## Summary
+
+This step was quite small, but it was the deep breath before the plundge. In the **[next step](https://github.com/vvvvalvalval/reagent-phonecat-tutorial/wiki/Step-07:-routing)**, we'll learn about _routing_.
