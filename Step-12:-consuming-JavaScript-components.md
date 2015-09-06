@@ -250,3 +250,11 @@ Note that our `<phone-detail-cpnt>` no longer needs to be stateful (the jQuery c
 ### Experiments
 
 Try to put back the thumbnails in the phone details, so that when you click on a thumbnail it causes the Carousel to transition to the appropriate slide (using the `.carousel(number)` [method](http://getbootstrap.com/javascript/#carouselnumber)).
+
+## Wrapping up
+
+This is the end of this tutorial, hopefully you've had some fun and you now have enough knowledge to start building rich client applications in ClojureScript and React.
+
+If something is not clear, or you would like to suggest an improvement, do not hesitate to file an issue to this repository.
+
+Cheers!
