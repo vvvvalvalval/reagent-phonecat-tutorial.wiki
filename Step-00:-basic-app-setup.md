@@ -61,7 +61,7 @@ This is the main entry point to our application: it gets called once our compile
 
 This function uses `reagent.core/render` to insert our dynamically generated views into the DOM *after* the page has loaded. The `[:p {some content}]` expression is Reagent for "Create a `<p>` DOM element with `{some content}` in it."
 
-Also, there is a `say-hello` that plays not role in what we see on the page:
+Also, there is a `say-hello` that plays no role in what we see on the page:
 ```clojure
 (defn say-hello! "Greets `name`, or the world if no name specified.
 Try and call this function from the ClojureScript REPL."
