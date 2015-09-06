@@ -207,3 +207,12 @@ Now let's actually write the view for this phone page:
 ```
 
 Here we have a `<phone-detail-cpnt>` component that accepts a phone data structure and returns the view for it, wrapped by a `<phone-page>` component that controls whether the phone has yet been loaded. `<phone-spec-component>` helps us keep the code concise by factoring out some of the DOM.
+
+## Summary
+
+We haven't introduced anything new in this step, but we've seen some interesting techniques : 
+
+* Combining ClojureScript data structures and functions enable us to write our rendering functions with very little boilerplate, as demonstrated e.g by `<phone-spec-cpnt>`
+* we've seen how to use our global app state as a local database for phones.
+
+I hope you're having fun! Now let's go to **[Step 10](https://github.com/vvvvalvalval/reagent-phonecat-tutorial/wiki/Step-10:-stateful-components)** to learn how to make Reagent components with local state.
