@@ -177,3 +177,9 @@ Now we'll use the Google Closure library to watch and set the URL, thanks to its
 ```
 
 Similarly to `state`, our `History` object must be defined using `defonce`.
+
+## Summary
+
+There are many strategies and library options for doing routing in Reagent app. In this case, we've combined the Google Closure library with bidi, a general-purpose bidirectional route-matching library. We'll see further refinements of this in Step 11.
+
+In the meantime, let's move to **[step 8](https://github.com/vvvvalvalval/reagent-phonecat-tutorial/wiki/Step-08-09:-phone-details-page)** to write the phone details page.
