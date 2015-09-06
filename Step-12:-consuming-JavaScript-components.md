@@ -253,8 +253,8 @@ Try to put back the thumbnails in the phone details, so that when you click on a
 
 ## Wrapping up
 
-This is the end of this tutorial, hopefully you've had some fun and you now have enough knowledge to start building rich client applications in ClojureScript and React.
+This is the end of this tutorial, hopefully you now have enough knowledge to start building rich client applications in ClojureScript and React.
 
 If something is not clear, or you would like to suggest an improvement, do not hesitate to file an issue to this repository.
 
-Cheers!
+Have fun!
