@@ -69,3 +69,9 @@ Finally, we call our function when we initialize our app:
   (load-phones! phones)
   (mount-root))
 ```
+
+## Summary
+
+We've learned how to use the `cljs-ajax` library to make AJAX more practical from ClojureScript.
+
+**[Next Step](https://github.com/vvvvalvalval/reagent-phonecat-tutorial/wiki/Step-06:-images,-links,-and-attributes)**. 
