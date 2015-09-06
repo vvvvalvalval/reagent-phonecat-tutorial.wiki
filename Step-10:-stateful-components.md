@@ -83,3 +83,14 @@ Fortunately, there's an easy solution to this. React lets us add a `key` propert
 Once this correction made, when we move from one page to another, the diffing algorithm can see that this is a different `phone-detail-cpnt` node. The initial `phone-detail-cpnt` node unmounts, a new one mounts and the initialization is performed again.
 
 For more insights on this topic, see React's documentation for [reconciliation](https://facebook.github.io/react/docs/reconciliation.html).
+
+## Summary
+
+Reagent helps us write components with very little tedium, but it is important to understand the lifecycle of such components : 
+
+* To make a stateful component, you write it not as a rendering function, but as a function which _returns_ a rendering function
+* the rendering function closes over some local state declared in the wrapping function
+* It is often useful to tie the lifecycle of stateful components using a `:key` metadata property, to make the component 'restart' under certain conditions.
+* Currently, we know how to make stateful components that initialize some local state, but not stateful components that need to clean up after themselves. We'll learn how to do that in [Step 12](https://github.com/vvvvalvalval/reagent-phonecat-tutorial/wiki/Step-12:-consuming-JavaScript-components) using React interop.
+
+In the **[next step](https://github.com/vvvvalvalval/reagent-phonecat-tutorial/wiki/Step-11:-Asynchrony-and-error-management-with-core.async)**, we'll introduce asynchrony and error management using Communicating Sequential Processes.
