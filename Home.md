@@ -39,7 +39,7 @@ To browse and run the code on your local machine, you'll need those installed:
 To download the full code for the tutorial, run these commands in a terminal window:
 
 ```bash
-git clone git@github.com:vvvvalvalval/reagent-phonecat-tutorial.git
+git clone https://github.com/vvvvalvalval/reagent-phonecat.git
 cd reagent-phonecat-tutorial/
 ```
 
