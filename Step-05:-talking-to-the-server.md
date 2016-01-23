@@ -66,7 +66,7 @@ Finally, we call our function when we initialize our app:
 
 ```clojure
 (defn init! []
-  (load-phones! phones)
+  (load-phones! state)
   (mount-root))
 ```
 
